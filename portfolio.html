@@ -1,33 +1,27 @@
+```html
 <!DOCTYPE html>
-<html lang="en">
-
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Portfolio</title>
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+    <title>JASHUVA Portfolio</title>
 
+    <style>
         body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f6fa;
-            color: #222;
+            background-color: black;
+            color: lime;
+            font-family: Arial;
+            margin: 20px;
         }
 
         header {
-            background: #173f70;
-            color: white;
+            background-color: #102010;
             text-align: center;
-            padding: 30px 15px;
+            padding: 20px;
         }
 
         nav {
-            background: #24558c;
+            background-color: darkgreen;
             text-align: center;
-            padding: 12px;
+            padding: 15px;
         }
 
         nav a {
@@ -36,80 +30,124 @@
             margin: 10px;
         }
 
-        main {
-            max-width: 850px;
-            margin: auto;
-            padding: 18px;
+        h2 {
+            color: lime;
         }
 
-        section {
-            background: white;
-            padding: 18px;
+        p {
+            color: white;
+            line-height: 1.5;
+        }
+
+        .box {
+            background-color: #102010;
+            padding: 15px;
             margin: 15px 0;
-            border-radius: 8px;
+            border: 1px solid lime;
+        }
+
+        a {
+            color: lime;
         }
 
         footer {
-            text-align: center;
-            background: #173f70;
+            background-color: darkgreen;
             color: white;
-            padding: 12px;
-        }
-
-        @media (max-width: 600px) {
-            nav a {
-                display: block;
-                margin: 8px;
-            }
-
-            header {
-                padding: 20px 10px;
-            }
+            text-align: center;
+            padding: 15px;
         }
     </style>
 </head>
 
 <body>
+
     <header>
-        <h1>Simhadri jashuva</h1>
-        <p>First-Year B.Tech Student | Cyber-security</p>
+        <h1>JASHUVA</h1>
+        <p>Security Enthusiast | Web Developer | Problem Solver</p>
     </header>
+
     <nav>
         <a href="#about">About</a>
-        <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </nav>
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hello! I am a student interested in learning programming and web development.</p>
-        </section>
-        <section id="education">
-            <h2>Academic Details</h2>
-            <p>B.Tech - Computer Science and Engineering</p>
-            <p>College: NRIIT UNIVERSITY</p>
-            <p>Year: First Year</p>
-        </section>
-        <section id="skills">
-            <h2>Technical Skills</h2>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Python Basics</li>
-            </ul>
-        </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <ol>
-                <li>Student Registration Form</li>
-                <li>Personal Portfolio</li>
-            </ol>
-        </section>
-    </main>
-    <footer>
-        <p>Contact: jashuva_015</p>
-    </footer>
-</body>
 
+    <div class="box" id="about">
+        <h2>[01] ABOUT ME</h2>
+
+        <p>
+            My name is Jashuva. My goal is to become a hacker.
+            I love learning about computer security, finding
+            system weaknesses and making systems stronger.
+            I also love music and watching anime.
+        </p>
+    </div>
+
+    <div class="box" id="skills">
+        <h2>[02] SKILLS</h2>
+
+        <ul>
+            <li>HTML / CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Linux / Shell</li>
+            <li>Networking</li>
+        </ul>
+    </div>
+
+    <div class="box" id="projects">
+        <h2>[03] PROJECTS</h2>
+
+        <h3>Project Alpha</h3>
+        <p>Python automation project.</p>
+        <p>Python | Automation</p>
+        <a href="https://simhadrijashuva.github.io/portfolio/#">
+            View Project
+        </a>
+
+        <hr>
+
+        <h3>Project Beta</h3>
+        <p>JavaScript web development project.</p>
+        <p>JavaScript | Web</p>
+        <a href="https://simhadrijashuva.github.io/portfolio/#">
+            View Project
+        </a>
+
+        <hr>
+
+        <h3>Project Gamma</h3>
+        <p>Website created using HTML and CSS.</p>
+        <p>HTML | CSS</p>
+        <a href="https://simhadrijashuva.github.io/portfolio/#">
+            View Project
+        </a>
+    </div>
+
+    <div class="box" id="contact">
+        <h2>[04] CONTACT</h2>
+
+        <p>Open to collaborations and new opportunities.</p>
+
+        <p>GitHub:
+            <a href="https://github.com/simhadrijashuva">
+                github.com/simhadrijashuva
+            </a>
+        </p>
+
+        <p>Telegram:
+            <a href="https://t.me/Jashuva_015">
+                t.me/Jashuva_015
+            </a>
+        </p>
+    </div>
+
+    <footer>
+        <p>© 2026 JASHUVA | All Rights Reserved</p>
+        <p>Connection Secured_</p>
+    </footer>
+
+</body>
 </html>
+```
